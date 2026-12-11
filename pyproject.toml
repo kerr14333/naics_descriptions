@@ -1,0 +1,9 @@
+[project]
+name = "naics-descriptions"
+version = "0.1.0"
+description = "Clean NAICS 2022 codes, titles, parents, and descriptions as one CSV"
+requires-python = ">=3.12"
+dependencies = ["pandas", "openpyxl", "requests"]
+
+[tool.uv]
+package = false
